@@ -3,9 +3,9 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "sfg"
+name = "pdnviz"
 version = "0.1.0"
-description = "Signal flow graph calculation and plotting in Python."
+description = "A tool to calculate and visually represent power distribution networks (PDNs) via python."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
