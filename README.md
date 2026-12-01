@@ -34,7 +34,7 @@ Dependencies
 
 - Tested with Python 3.14
     - Should work with 3.7 or newer (not tested)
-- Packets: `scipy graphviz openpyxl`; you can use the `Pipfile` with [Pipenv](https://pipenv.pypa.io/en/latest/).
+- Packets: `scipy graphviz openpyxl`; you can run `uv sync` to let [uv](https://docs.astral.sh/uv/) install the dependencies.
 
 
 How To Get Started

@@ -1,7 +1,20 @@
-**/__pycache__
-.vscode/
+# Python cache
+**/__pycache__/
+**/.mypy_pycache/
+
+# Python environment
+.venv/
+uv.lock
+
+# artifacts and experiments
+output/
+samples/output/
+doc/**/*.doc
+doc/**/*.drawio
 doc/build/
 doc/source/
 doc/Makefile
 doc/*.bat
-samples/output/
+
+# IDE
+.vscode/
